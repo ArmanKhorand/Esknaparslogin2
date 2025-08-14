@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحه ثبت نام اسکان پارس</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="media/watermark_-02.png"  sizes="32x32">
+</head>
+<body dir="rtl">
+<div class="form-c">
+    <div class="main">
+        <div class="logo-c">
+            <img src="media/logo-color.png" alt="eskanlogo">
+        </div>
+        <h1 class="title">ایجاد حساب کاربری</h1>
+        <div class="user-info">
+            <a href="">مشاور املاک</a>
+            <a href="">کاربر عادی</a>
+        </div>
+        <form action="" autocomplete="off">
+            <input type="text" placeholder="استان">
+            <input type="text" placeholder="شهر">
+            <input type="text" placeholder="نام آژانس">
+            <input type="text" placeholder="نام مدیر">
+            <input type="text" placeholder="آدرس">
+            <input type="text" inputmode="numeric" placeholder="تلفن">
+            <input type="email" inputmode="email" placeholder="ایمیل (اختیاری)">
+            <input type="text" inputmode="url" placeholder="وبسایت (اختیاری)">
+            <label for="logo">لوگوی آژانس <span style="color: #868686;">(اختیاری)</span></label>
+            <div class="file-upload-wrapper">
+                <button class="custom-file-button">عکس خود را انتخاب کنید</button>
+                <input type="file" id="real-file-input" class="hidden-file-input">
+                <span id="file-name">هیچ فایلی انتخاب نشده</span>
+            </div>
+            <label for="manager">عکس پروفایل مدیر <span style="color: #868686;">(اختیاری)</span></label>
+            <div class="file-upload-wrapper">
+                <button class="custom-file-button">عکس خود را انتخاب کنید</button>
+                <input type="file" id="real-file-input" class="hidden-file-input">
+                <span id="file-name">هیچ فایلی انتخاب نشده</span>
+            </div>
+            <label for="">موقعیت مکانی آژانس <span style="color: #868686;">(اختیاری)</span></label>
+        </form>
+    </div>
+    <p style="margin: 10px; text-align: center;">با ثبت نام در وبسایت اسکان پارس شما <a href="" id="rules">شرایط و قوانین</a> مجموعه را پذیرفته اید</p>
+    <button type="button" class="submit-btn">ثبت نام</button>
+</div>
+<script>
+    document.querySelector('.custom-file-button').addEventListener('click', function() {
+      document.querySelector('.hidden-file-input').click();
+    });
+    
+    document.querySelector('.hidden-file-input').addEventListener('change', function(e) {
+      const fileName = e.target.files[0] ? e.target.files[0].name : 'هیچ فایلی انتخاب نشده';
+      document.querySelector('#file-name').textContent = fileName;
+    });
+</script>
+</body>
+</html>

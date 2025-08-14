@@ -1,0 +1,112 @@
+@import url("other.css");
+@font-face {
+    font-family: irans;
+    src: url(fonts/IRANSansWeb.woff2);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: irans;
+}
+a {
+    text-decoration: none;
+    color: #000;
+}
+.title {
+    text-align: center;padding: 20px;font-weight: 700; font-size: 1.8em;
+}
+.form-c {
+    width: 100%;
+    display: flex;
+    padding: 10px 0px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    & > .main {
+        max-width: 1200px;
+        padding: 30px 20px;
+        margin: 20px 0px 10px 0px;
+        /* border: 1px solid #a3a3a3; */
+        & > .logo-c {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        & > .user-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-around;
+            margin: 10px;
+            & > a:nth-child(1){
+                border-bottom: 1px solid #5dadec;
+                color: #5dadec;
+                &:hover {
+                    border-bottom: 1px solid #1d99f8;
+                    color: #1d99f8;
+                }
+            }
+        }
+        & > form {
+            display: grid;
+            margin: 30px 0px 0px 0px;
+            grid-template-columns: auto auto;
+            gap: 10px 20px;
+            & > input {
+                padding: 10px;
+                text-align: center;
+                font-size: 14px;
+                &:hover, &:focus{
+                    outline: 1px solid #5dadec;
+                }
+                &::placeholder {
+                    font-size: 14px;
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
+#rules {
+    color: #5dadec;
+
+    &:hover {
+        color: #1d99f8;
+        border-bottom: 1px solid #1d99f8;
+    }
+}
+.submit-btn {
+    margin: 18px 0px 0px 0px;
+    border: 0;
+    padding: 12px 80px;
+    background-color: #5dadec;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    &:hover, &:active {
+        background-color: #1d99f8;
+    }
+}
+.hidden-file-input {
+  display: none;
+}
+
+.custom-file-button {
+  padding: 8px 12px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.custom-file-button:hover {
+  background: #45a049;
+}
+
+#file-name {
+  margin-left: 10px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 14px;
+}

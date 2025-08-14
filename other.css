@@ -1,0 +1,30 @@
+@media only screen and (max-width: 1200px) {
+    
+}
+@media only screen and (max-width: 1000px) {
+
+}
+@media only screen and (max-width: 800px) {
+
+}
+@media only screen and (max-width: 600px) {
+    .form-c {
+        & > .main {
+            & > h1 {
+                font-size: 1.5em;
+            }
+            & > .logo-c {
+                & > img {
+                    width: 280px;
+                }
+            }
+        }
+    }
+    .form-c .main form {
+        grid-template-columns: auto !important;
+    }
+    #file-name {
+        display: block;
+        margin: 5px; 
+    }
+}
